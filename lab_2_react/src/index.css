@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer base {
+  /* Базовий вигляд сторінки */
+  body {
+    @apply bg-white text-gray-900 transition-colors duration-300;
+  }
+
+  /* Вигляд сторінки, коли додано клас "dark" */
+  html.dark body {
+    @apply bg-gray-900 text-gray-100;
+  }
+
+  /* Автоматична зміна фону для всіх ваших блоків */
+  html.dark .bg-white {
+    @apply bg-gray-800 border-gray-700;
+  }
+}
+
